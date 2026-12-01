@@ -13,23 +13,23 @@
 ## Checklist de requisitos
 
 ### Aplicação
-- [ ] Flask + Jinja2 (templates)
-- [ ] Flask-WTF (formulários)
-- [ ] SQLAlchemy (persistência)
-- [ ] python-dotenv (configuração via `.env`)
-- [ ] **No mínimo 5 rotas**
-- [ ] **No mínimo 3 models**
-- [ ] **No mínimo 2 forms**
-- [ ] **Log** com registro de informações para debug
+- [x] Flask + Jinja2 (templates)
+- [x] Flask-WTF (formulários)
+- [x] SQLAlchemy (persistência)
+- [x] python-dotenv (configuração via `.env`)
+- [x] **No mínimo 5 rotas** (21)
+- [x] **No mínimo 3 models** (5: Trilha, Equipe, Participante, Atividade, Mensagem)
+- [x] **No mínimo 2 forms** (5: Inscricao, Equipe, Atividade, Contato, Login)
+- [x] **Log** com registro de informações para debug
 
 ### Entrega (feita por 1 único membro do grupo)
 - [ ] Link da aplicação rodando no **PythonAnywhere**
 - [ ] Link do código no **GitHub**
 
 ### README.md no GitHub (obrigatório)
-- [ ] Preâmbulo: nome do grupo, lista de componentes e **divisão de tarefas**
-- [ ] Descrição detalhada da organização da aplicação (diretórios e arquivos)
-- [ ] Guia do usuário da aplicação
+- [x] Preâmbulo: nome do grupo, lista de componentes e **divisão de tarefas** (o grupo não tem nome; a tabela de integrantes identifica o grupo)
+- [x] Descrição detalhada da organização da aplicação (diretórios e arquivos)
+- [x] Guia do usuário da aplicação
 
 ## Material de referência
 

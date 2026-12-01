@@ -7,7 +7,7 @@
 
 {% block conteudo %}
   <div class="content-panel mx-auto">
-    <h1 class="h3 fw-bold page-heading">Inscrição confirmada</h1>
+    <h1 class="h3 fw-bold page-heading">Sua inscrição</h1>
     <p>Guarde este código para consultar ou cancelar sua inscrição:</p>
     <p class="h2 fw-bold text-primary text-break" aria-label="Código da inscrição">
       {{ participante.codigo }}
@@ -23,7 +23,7 @@
       <dt class="col-sm-4">Instituição</dt>
       <dd class="col-sm-8">{{ participante.instituicao }}</dd>
       <dt class="col-sm-4">Nível</dt>
-      <dd class="col-sm-8">{{ participante.nivel|replace('_', ' ')|capitalize }}</dd>
+      <dd class="col-sm-8">{{ {'iniciante': 'Iniciante', 'intermediario': 'Intermediário', 'avancado': 'Avançado'}.get(participante.nivel, participante.nivel) }}</dd>
       <dt class="col-sm-4">Inscrito em</dt>
       <dd class="col-sm-8">{{ participante.inscrito_em|data_hora_br }}</dd>
       {% if participante.equipe %}
