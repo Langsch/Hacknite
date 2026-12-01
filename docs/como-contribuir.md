@@ -41,7 +41,7 @@ Isso apaga o banco e recria tudo com os dados de exemplo do `seed.py`.
 | `seed.py` | dados de exemplo, uma função por parte | cada um na sua função |
 | `trabalho1/` | site estático do Trabalho 1, só referência | ninguém |
 
-Cada parte já tem as rotas criadas mostrando uma página "em construção". É só trocar pela implementação de verdade. Os pontos para completar estão marcados no código com `TODO (parte N)`.
+No começo do projeto cada parte tinha as rotas criadas com uma página provisória e os pontos a completar marcados com `TODO (parte N)`. Hoje todas as partes estão implementadas.
 
 Se precisar mudar arquivo de outra parte ou da infra, fala no grupo antes. Assim ninguém pisa no código do outro e não dá conflito.
 
@@ -102,5 +102,5 @@ git push -u origin parte-2-equipes
 - [ ] Todas as rotas da sua parte abrem e os forms mostram os erros de validação
 - [ ] Testou no celular (ou com o DevTools em modo responsivo)
 - [ ] As ações importantes aparecem em `logs/hacknite.log`
-- [ ] Não sobrou `TODO (parte N)` da sua parte nem a página "em construção"
+- [ ] Não sobrou `TODO (parte N)` da sua parte
 - [ ] Atualizou a sua função no `seed.py`
