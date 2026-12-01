@@ -6,8 +6,6 @@ Site do hackathon HackNite 2026 (UFF), feito em Flask. Trabalho 2 da disciplina 
 
 ## Grupo
 
-**Nome do grupo:** _a preencher_
-
 | Integrante | GitHub | Parte |
 |---|---|---|
 | Rafael Langsch | `Langsch` | Infraestrutura (estrutura do projeto, layout base, configuração, log, área da organização), revisão final, guia do usuário e deploy |

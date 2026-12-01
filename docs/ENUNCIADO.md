@@ -27,7 +27,7 @@
 - [ ] Link do código no **GitHub**
 
 ### README.md no GitHub (obrigatório)
-- [ ] Preâmbulo: nome do grupo, lista de componentes e **divisão de tarefas**
+- [x] Preâmbulo: nome do grupo, lista de componentes e **divisão de tarefas** (o grupo não tem nome; a tabela de integrantes identifica o grupo)
 - [x] Descrição detalhada da organização da aplicação (diretórios e arquivos)
 - [x] Guia do usuário da aplicação
 
