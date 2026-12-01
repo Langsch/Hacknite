@@ -2,7 +2,7 @@
 
 Site do hackathon HackNite 2026 (UFF), feito em Flask. Trabalho 2 da disciplina Introdução ao Web Avançado (2026-2), que transforma o site estático do Trabalho 1 em uma aplicação com banco de dados.
 
-**Aplicação no ar:** _a preencher (link do PythonAnywhere)_
+**Aplicação no ar:** <https://langsch.pythonanywhere.com>
 
 ## Grupo
 
