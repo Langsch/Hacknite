@@ -23,8 +23,8 @@
 - [x] **Log** com registro de informações para debug
 
 ### Entrega (feita por 1 único membro do grupo)
-- [ ] Link da aplicação rodando no **PythonAnywhere**
-- [ ] Link do código no **GitHub**
+- [x] Link da aplicação rodando no **PythonAnywhere**: <https://langsch.pythonanywhere.com>
+- [x] Link do código no **GitHub**: <https://github.com/Langsch/Hacknite>
 
 ### README.md no GitHub (obrigatório)
 - [x] Preâmbulo: nome do grupo, lista de componentes e **divisão de tarefas** (o grupo não tem nome; a tabela de integrantes identifica o grupo)
